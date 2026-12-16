@@ -4,3 +4,4 @@
 /package-lock.json export-ignore
 /scripts export-ignore
 /.gitattributes export-ignore
+/.wp-env.override.json export-ignore

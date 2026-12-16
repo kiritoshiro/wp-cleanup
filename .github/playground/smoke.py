@@ -98,8 +98,11 @@ def blueprint(config, logs_vfs):
 
 def start_server(args, config, root, logs_dir, workdir):
     bp_path = os.path.join(workdir, "blueprint.json")
+    bp = blueprint(config, "/logs")
+    # The CLI ignores --php and --wp when the blueprint names no versions.
+    bp["preferredVersions"] = {"php": args.php, "wp": args.wp}
     with open(bp_path, "w", encoding="utf-8") as fh:
-        json.dump(blueprint(config, "/logs"), fh, indent=2)
+        json.dump(bp, fh, indent=2)
     cmd = ["npx", "--yes", CLI, "server", f"--port={PORT}", f"--php={args.php}", f"--wp={args.wp}",
            f"--blueprint={bp_path}", "--mount-dir", logs_dir, "/logs"]
     for mount in config["mounts"]:
