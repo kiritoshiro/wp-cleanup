@@ -4,7 +4,7 @@
  * Description:       Finds data left behind by removed plugins and themes (options, tables, cron events, meta, post types, transients, folders), explains who owns it, and removes it with a restorable backup. Also converts images to AVIF with an optional JPEG fallback.
  * Version:           0.13.0
  * Requires at least: 6.0
- * Requires PHP:      7.4
+ * Requires PHP:      8.4
  * Author:            kiritoshiro
  * Update URI:        https://github.com/kiritoshiro/wp-cleanup
  * License:           GPL-2.0-or-later

@@ -135,7 +135,7 @@ final class Updater {
 			'version'      => $release['version'],
 			'url'          => $release['url'],
 			'package'      => $release['package'],
-			'requires_php' => '7.4',
+			'requires_php' => '8.4',
 		);
 	}
 
@@ -162,7 +162,7 @@ final class Updater {
 			'author'        => 'kiritoshiro',
 			'homepage'      => 'https://github.com/' . self::REPO,
 			'requires'      => '6.0',
-			'requires_php'  => '7.4',
+			'requires_php'  => '8.4',
 			'last_updated'  => $release['published'],
 			'download_link' => $release['package'],
 			'sections'      => array(

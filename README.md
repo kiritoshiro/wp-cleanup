@@ -214,7 +214,7 @@ wp cleanup delete-backup <backup-id> --yes
 
 ## Development
 
-Requirements: PHP 7.4+ and WordPress 6.0+. Tested on PHP 8.3 with WordPress 7.1.2 and MySQL 8.4.
+Requirements: PHP 8.4+ and WordPress 6.0+. CI tests it on PHP 8.4 with the latest WordPress.
 
 The admin page loads `assets/admin.min.js` and `assets/admin.min.css`, or the readable `admin.js` and `admin.css` when `SCRIPT_DEBUG` is on or a minified copy is missing. After editing a source, rebuild the copies with Node.js 24 and commit them; CI fails when a committed copy is out of date. `package.json`, `package-lock.json` and `scripts/` are left out of release ZIPs (`.gitattributes`).
 
